@@ -11,6 +11,12 @@ http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8
 EXTINF:-1 tvg-id="Kanal1" group-title="ja",Dvojka
 http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
 
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Prima
+http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Prima SK
+http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8
+
 EXTINF:-1 tvg-id="Kanal1" group-title="ja",BBC
 http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
 
@@ -52,6 +58,9 @@ http://88.212.15.50/live/test_ngw/playlist.m3u8
 
 EXTINF:-1 tvg-id="Kanal1" group-title="ja",Spektrum
 http://88.212.15.50/live/test_spektrum/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Viasat Nature
+http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
 
 EXTINF:-1 tvg-id="Kanal1" group-title="ja",:24
 http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
