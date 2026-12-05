@@ -8,64 +8,64 @@ http://88.212.15.50/live/test_ct2_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal1" group-title="ja",Jednotka
 http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Dvojka
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Dvojka
 http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Prima
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Prima
 http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Prima SK
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Prima SK
 http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",BBC
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",BBC
 http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Ct Sport
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Ct Sport
 http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Prima Sport
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Prima Sport
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",RTVS Sport
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",RTVS Sport
 http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Eurosport 1
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Eurosport 1
 http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Eurosport 2
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Eurosport 2
 http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Eurosport 4k
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Eurosport 4k
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",sport 1
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",sport 1
 http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",sport 2
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",sport 2
 http://88.212.15.50/live/test_sport_2/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Arena sport 1
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Arena sport 1
 http://88.212.15.50/live/test_arenasport/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Arena sport 2
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Arena sport 2
 http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",History
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",History
 http://88.212.15.50/live/test_history/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",NG Wild
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",NG Wild
 http://88.212.15.50/live/test_ngw/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Spektrum
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Spektrum
 http://88.212.15.50/live/test_spektrum/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Viasat Nature
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Viasat Nature
 http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",:24
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",:24
 http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 
-EXTINF:-1 tvg-id="Kanal1" group-title="ja",Ct 24
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Ct 24
 http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8
 
 
