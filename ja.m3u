@@ -1,0 +1,62 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Ct 1
+http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Ct 2
+http://88.212.15.50/live/test_ct2_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kanal1" group-title="ja",Jednotka
+http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Dvojka
+http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",BBC
+http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Ct Sport
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Prima Sport
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",RTVS Sport
+http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Eurosport 1
+http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Eurosport 2
+http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Eurosport 4k
+http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",sport 1
+http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",sport 2
+http://88.212.15.50/live/test_sport_2/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Arena sport 1
+http://88.212.15.50/live/test_arenasport/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Arena sport 2
+http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",History
+http://88.212.15.50/live/test_history/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",NG Wild
+http://88.212.15.50/live/test_ngw/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Spektrum
+http://88.212.15.50/live/test_spektrum/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",:24
+http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
+
+EXTINF:-1 tvg-id="Kanal1" group-title="ja",Ct 24
+http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8
+
+

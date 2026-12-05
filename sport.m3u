@@ -1,5 +1,0 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="Kanal1" group-title="Sport",Canal+
-http://127.0.0.1:6878/ace/getstream?id=92b6ba09dae4bbb8a67a405125d08ca8d15380ee&hlc=1&transcode_audio=0&transcode_mp3=0&transcode_ac3=0&preferred_audio_language=eng&_idx=-1
-
-
